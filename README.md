@@ -16,6 +16,13 @@ A single print that keeps all Tineco Floor One S7 Stretch accessories in one pla
 |---|---|
 | ![Render front](images/render_front.png) | ![Render top](images/render_top.png) |
 
+### Print timelapse
+[▶ Timelapse video (14 s)](images/timelapse.mp4)
+
+| Printing | Done |
+|---|---|
+| ![Printing](images/printing_1.jpg) | ![Done](images/printing_2.jpg) |
+
 Size: 247 × 245 mm, 10 mm base. Fits 256 mm beds (Bambu X1, P1, P2S, A1). Too large for the A1 mini.
 
 ## Files
